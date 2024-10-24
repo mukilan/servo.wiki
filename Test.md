@@ -121,7 +121,7 @@ Test the embedding of tables
   </tbody>
 </table>
 <p>&nbsp;</p>
-<span>Page: <a href="[https://www.amazon.com/dp/B07S9XZYN2](view-source:https://www.amazon.com/dp/B07S9XZYN2)">https://www.amazon.com/dp/B07S9XZYN2</a>
+<span>Page: <a href="https://www.amazon.com/dp/B07S9XZYN2">https://www.amazon.com/dp/B07S9XZYN2</a>
 <table border="1">
   <thead>
     <tr><th></th><th colspan=5>Cores</th></tr>
